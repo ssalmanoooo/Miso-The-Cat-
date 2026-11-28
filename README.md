@@ -2,9 +2,8 @@
 
 ![Miso purring in the app](assets/miso-actual-cat.jpg)
 
-Cover uses the actual app drawing with an added name bubble and purring text.
 
-A little orange cat on your local Wi-Fi. Hover your hand over an IR sensor to
+A beginner-friendly ESP32 project featuring a little orange cat on your local Wi-Fi. Hover your hand over an IR sensor to
 pet Miso, or press a button to feed it.
 
 The ESP32 hosts the whole animated page. After uploading, you can power the
@@ -22,6 +21,8 @@ Open its local IP from a phone or computer on the same Wi-Fi.
 - **Phone or computer with a browser**, connected to the same Wi-Fi.
 
 Optional parts are a **breadboard** and a **ZS-1057 screw-terminal expansion board** for easier wiring. The button uses the ESP32's internal pull-up resistor.
+
+The build uses simple wiring and ready-to-upload Arduino code, with step-by-step setup instructions for beginners.
 
 ## Features
 
@@ -136,38 +137,5 @@ The included cat_page.h means you can upload without installing Python.
 - **Button does nothing:** verify the contact pair and GPIO25/GND connections.
 - **HTML edits missing:** regenerate cat_page.h, upload again, then reload.
 - **Power bank turns off:** use one that stays on at the ESP32's relatively low load.
-
-## Upload this project to GitHub
-
-1. Extract this ZIP.
-2. Create a GitHub repository, for example **esp32-miso-cat**.
-3. Choose **uploading an existing file** or **Add file > Upload files**.
-4. Upload the extracted folder's contents, preserving both subfolders.
-   README.md should be at the repository root.
-5. Commit the files.
-
-Or run these commands from the extracted folder:
-
-    git init
-    git add .
-    git commit -m "Add ESP32 virtual cat"
-    git branch -M main
-    git remote add origin https://github.com/YOUR-USERNAME/esp32-miso-cat.git
-    git push -u origin main
-
-Replace the example URL with your repository's URL.
-GitHub stores the source. The working cat page is hosted on your ESP32's local IP.
-
-## Privacy
-
-The cat application's browser requests go only to /api/state on your ESP32.
-There are no analytics scripts, remote fonts, tracking pixels or external app APIs.
-Pet/feed counts stay on the ESP32 and are sent to browsers that open its local page.
-Your local IP is visible to devices on your own network.
-The repository contains no home network password or personal IP address.
-The setup-network password is a default included in the source.
-Uploading the project to GitHub shares its source and this cover image with GitHub
-and, for a public repository, anyone who views it. GitHub receives ordinary
-connection information such as your public IP when you use its website.
 
 
